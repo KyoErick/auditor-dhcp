@@ -1,0 +1,27 @@
+! Exemplo didático agregado das cinco LANs
+ip dhcp excluded-address 192.168.1.1
+ip dhcp excluded-address 192.168.2.1
+ip dhcp excluded-address 192.168.3.1
+ip dhcp excluded-address 192.168.4.1
+ip dhcp excluded-address 192.168.5.1
+!
+ip dhcp pool LAN1
+ network 192.168.1.0 255.255.255.0
+ default-router 192.168.1.1
+!
+ip dhcp pool LAN2
+ network 192.168.2.0 255.255.255.0
+ default-router 192.168.2.1
+!
+ip dhcp pool LAN3
+ network 192.168.3.0 255.255.255.0
+ default-router 192.168.3.1
+!
+ip dhcp pool LAN4
+ network 192.168.4.0 255.255.255.0
+ default-router 192.168.4.1
+!
+ip dhcp pool LAN5
+ network 192.168.5.0 255.255.255.0
+ default-router 192.168.5.1
+!
